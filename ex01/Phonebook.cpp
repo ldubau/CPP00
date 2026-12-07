@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 23:47:42 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/07 16:55:37 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/07 17:12:36 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,27 +29,32 @@ void Phonebook::addContact()
 	while (first_name == "")
 	{
 		std::cout << "Enter your first name: ";
-		std::getline(std::cin, first_name);
+		if (!std::getline(std::cin, first_name))
+			return;
 	}
 	while (last_name == "")
 	{
 		std::cout << "Enter your last name: ";
-		std::getline(std::cin, last_name);
+		if (!std::getline(std::cin, last_name))
+			return;
 	}
 	while (nickname == "")
 	{
 		std::cout << "Enter your nickname: ";
-		std::getline(std::cin, nickname);
+		if (!std::getline(std::cin, nickname))
+			return;
 	}
 	while (number == "")
 	{
 		std::cout << "Enter your phone number: ";
-		std::getline(std::cin, number);
+		if (!std::getline(std::cin, number))
+			return;
 	}
 	while (darkest_secret == "")
 	{
 		std::cout << "Enter your darkest secret: ";
-		std::getline(std::cin, darkest_secret);
+		if (!std::getline(std::cin, darkest_secret))
+			return;
 	}
 	Contact		contact(first_name, last_name, nickname, number, darkest_secret);
 	_contacts[_oldest] = contact;

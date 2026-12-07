@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:56:58 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/02 22:37:31 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/07 16:43:02 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,11 +30,11 @@ class Contact
 			std::string phone_number, std::string darkest_secret);
 		~Contact();
 
-		std::string	display_first_name();
-		std::string	display_last_name();
-		std::string	display_nickname();
-		std::string	display_number();
-		std::string	display_darkest_secret();
+		std::string	display_first_name() const;
+		std::string	display_last_name() const;
+		std::string	display_nickname() const;
+		std::string	display_number() const;
+		std::string	display_darkest_secret() const;
 };
 
 #endif

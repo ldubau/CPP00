@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 14:25:10 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/02 22:39:52 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/07 16:51:34 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,33 +21,28 @@ Contact::Contact(std::string first_name, std::string last_name, std::string nick
 
 Contact::~Contact(){}
 
-std::string	Contact::display_first_name()
+std::string	Contact::display_first_name() const
 {
-	std::string first_name = _first_name;
-	return (first_name);
+	return (_first_name);
 }
 
-std::string	Contact::display_last_name()
+std::string	Contact::display_last_name() const
 {
-	std::string last_name = _last_name;
-	return (last_name);
+	return (_last_name);
 }
 
-std::string	Contact::display_nickname()
+std::string	Contact::display_nickname() const
 {
-	std::string nickname = _nickname;
-	return (nickname);
+	return (_nickname);
 }
 
-std::string	Contact::display_number()
+std::string	Contact::display_number() const
 {
-	std::string number = _number;
-	return  (number);
+	return  (_number);
 }
 
-std::string	Contact::display_darkest_secret()
+std::string	Contact::display_darkest_secret() const
 {
-	std::string darkest_secret = _darkest_secret;
-	return (darkest_secret);
+	return (_darkest_secret);
 }
 

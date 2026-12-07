@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 23:47:38 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/03 23:58:11 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/07 16:49:20 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,8 +28,8 @@ class Phonebook
 		Phonebook();
 		~Phonebook();
 		void addContact();
-		void displayList();
-		void displayContact(int index);
+		void displayList() const;
+		void displayContact(int index) const;
 		int count_acces();
 };
 

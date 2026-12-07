@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 23:47:42 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/04 00:00:48 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/07 16:55:37 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,27 +20,37 @@ Phonebook::~Phonebook(){}
 
 void Phonebook::addContact()
 {
-	std::string first_name;
-	std::string last_name;
-	std::string nickname;
-	std::string number;
-	std::string darkest_secret;
+	std::string first_name = "";
+	std::string last_name = "";
+	std::string nickname = "";
+	std::string number = "";
+	std::string darkest_secret = "";
 
-	std::cout << "Enter your first name: ";
-	std::getline(std::cin, first_name);
-
-	std::cout << "Enter your last name: ";
-	std::getline(std::cin, last_name);
-
-	std::cout << "Enter your nickname: ";
-	std::getline(std::cin, nickname);
-
-	std::cout << "Enter your phone number: ";
-	std::getline(std::cin, number);
-
-	std::cout << "Enter your darkest secret: ";
-	std::getline(std::cin, darkest_secret);
-
+	while (first_name == "")
+	{
+		std::cout << "Enter your first name: ";
+		std::getline(std::cin, first_name);
+	}
+	while (last_name == "")
+	{
+		std::cout << "Enter your last name: ";
+		std::getline(std::cin, last_name);
+	}
+	while (nickname == "")
+	{
+		std::cout << "Enter your nickname: ";
+		std::getline(std::cin, nickname);
+	}
+	while (number == "")
+	{
+		std::cout << "Enter your phone number: ";
+		std::getline(std::cin, number);
+	}
+	while (darkest_secret == "")
+	{
+		std::cout << "Enter your darkest secret: ";
+		std::getline(std::cin, darkest_secret);
+	}
 	Contact		contact(first_name, last_name, nickname, number, darkest_secret);
 	_contacts[_oldest] = contact;
 	_oldest = (_oldest + 1) % 8;
@@ -55,7 +65,7 @@ std::string	trunk_name(std::string name)
 	return (name);
 }
 
-void Phonebook::displayList()
+void Phonebook::displayList() const
 {
 	int	i = 0;
 
@@ -73,7 +83,7 @@ void Phonebook::displayList()
 }
 
 
-void Phonebook::displayContact(int index)
+void Phonebook::displayContact(int index) const
 {
 	std::cout << "first name : " << _contacts[index].display_first_name() << std::endl;
 	std::cout << "last name : " << _contacts[index].display_last_name() << std::endl;

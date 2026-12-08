@@ -6,7 +6,7 @@
 /*   By: ldubau <ldubau@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 17:24:25 by ldubau            #+#    #+#             */
-/*   Updated: 2026/12/08 18:08:01 by ldubau           ###   ########.fr       */
+/*   Updated: 2026/12/08 18:21:49 by ldubau           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,7 +83,7 @@ void	Account::makeDeposit( int deposit )
 	_totalAmount += deposit, _totalNbDeposits++; //index:0;p_amount:42;deposit:5;amount:47;nb_deposits:1
 	_displayTimestamp();
 	std::cout << "index:" << _accountIndex << ";p_amount:" << p_amount << ";deposit:" << deposit
-			<< ";amount:" << _amount << ";nb_deposits:" << _totalNbDeposits << std::endl;
+			<< ";amount:" << _amount << ";nb_deposits:" << _nbDeposits << std::endl;
 }
 
 bool	Account::makeWithdrawal( int withdrawal )
